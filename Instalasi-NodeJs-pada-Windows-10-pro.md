@@ -12,3 +12,14 @@ Kelebihan Memakai Node.js :
 - ekosistem yang ada pada perangkat saya ialah windows 10 pro
 ![Screenshot (262)](https://user-images.githubusercontent.com/62319796/76924545-39966080-6909-11ea-8b4c-63690406c6ec.png)
 
+- langkah-langkah untuk Menginstalasi NodeJs pada Sistem Operasi Windows 10 pro antara lain : 
+1. Download NodeJs pada website resmi https://nodejs.org/en/ pilih recomended for most users
+2. ikuti instruksi instal aplikasi seperti biasa
+3. pilih destinasi NodeJs Ditempatkan ![Screenshot (256)](https://user-images.githubusercontent.com/62319796/76924757-ec66be80-6909-11ea-8b6b-9978b52bddc3.png)
+4. pilih add to path pada custom setup ![Screenshot (257)](https://user-images.githubusercontent.com/62319796/76924998-a3fbd080-690a-11ea-9ef2-fdba9d6044f9.png)
+5. Tunggu instalasi selesai dan dapat info bahwa NodeJs sudah terinstal ![Screenshot (258)](https://user-images.githubusercontent.com/62319796/76925154-110f6600-690b-11ea-9b2a-fbee24d7fd3d.png)
+6. Lalu Buka Command Prompt dan ketik npm dan akan muncul info-info NodeJs pad Sistem Operasi yang telah di instal NodeJs
+![Screenshot (259)](https://user-images.githubusercontent.com/62319796/76925439-0e614080-690c-11ea-8ccf-9940ebad156b.png)
+7.setelah itu tulis lagi di command prompt node -v dan ketik lagi dibawahnya setelah di enter dengan tulisan npm -v maka akan muncul versi dari NodeJs itu sendiri ![Screenshot (260)](https://user-images.githubusercontent.com/62319796/76925785-2eddca80-690d-11ea-8244-ced6a5e68936.png)
+
+- hasil isntalasi pad NodeJs pada Sistem Operasi windows 10 pro ![Screenshot (260)](https://user-images.githubusercontent.com/62319796/76925785-2eddca80-690d-11ea-8244-ced6a5e68936.png)
