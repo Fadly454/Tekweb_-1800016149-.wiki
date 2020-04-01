@@ -13,4 +13,4 @@ cd TekwebLanjut ng server
 12. Maka akan keluar hasilnya seperti pentunjuk yang telah diikuti
 
 
-*Note : mohon maaf sebelumnya kak, dikarenakan saya sendiri tidak mempunyai laptop jadi tidak bisa menguji cobaannya secara langsung, sekali lagi mohon maafnya🙏*
+*Note : mohon maaf sebelumnya kak, dikarenakan saya sendiri tidak mempunyai laptop jadi tidak bisa menguji cobaannya secara langsung, sekali lagi mohon maafnya🙏 dan pc lagi dalam pengiriman dari jogja*
